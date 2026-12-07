@@ -1,0 +1,17 @@
+[project]
+name = "inspect-two-agent-oversight"
+version = "0.1.0"
+description = "A small two-agent oversight eval for Inspect: worker, checker, and an independent log monitor."
+authors = [{ name = "Fathin Dosunmu" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["inspect_ai>=0.3.295"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.entry-points.inspect_ai]
+oversight = "oversight.scripted"
+
+[tool.setuptools]
+packages = ["oversight"]

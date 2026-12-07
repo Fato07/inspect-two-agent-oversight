@@ -1,0 +1,7 @@
+venv/
+logs/
+runs/
+__pycache__/
+*.egg-info/
+logs_err_*.txt
+.pytest_cache/
